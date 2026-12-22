@@ -6,7 +6,7 @@
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="x-apple-disable-message-reformatting">
     <meta name="format-detection" content="telephone=no,address=no,email=no,date=no,url=no">
-    <title>BitByBit Club Recruitment Email | AY 2026-27</title>
+    <title>BitByBit Club Recruitment | AY 2026-27</title>
 
     <!--[if mso]>
     <noscript>
@@ -101,7 +101,15 @@
         }
 
         .team-row {
+            cursor: pointer;
             transition: background-color 0.18s ease, border-color 0.18s ease;
+        }
+        .team-row:hover {
+            background-color: #173d6a !important;
+        }
+        .team-row.is-picked {
+            background-color: #194375 !important;
+            box-shadow: inset 3px 0 0 #6cbcf7;
         }
 
         .btn-apply-light {
@@ -112,6 +120,21 @@
             background-color: #eef5fc !important;
             transform: translateY(-1px);
             box-shadow: 0 10px 24px rgba(8, 26, 48, 0.34);
+        }
+
+        .btn-copy-inline {
+            background: transparent;
+            border: 0;
+            padding: 0;
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
+            font-size: 12px;
+            color: #d0e3f7;
+            text-decoration: underline;
+            text-underline-offset: 2px;
+            cursor: pointer;
+        }
+        .btn-copy-inline:hover {
+            color: #ffffff;
         }
 
         .contact-tel:hover {
@@ -401,7 +424,7 @@
 
                                 <!-- 01 Event Management -->
                                 <tr>
-                                    <td class="team-row" style="padding:14px 12px; border-bottom:1px solid rgba(154,200,245,0.14);">
+                                    <td class="team-row" data-team="Event Management" style="padding:14px 12px; border-bottom:1px solid rgba(154,200,245,0.14);">
                                         <table role="presentation" cellpadding="0" cellspacing="0" border="0" width="100%">
                                             <tr>
                                                 <td width="50" valign="top" style="width:50px; padding-right:12px;">
@@ -424,7 +447,7 @@
 
                                 <!-- 02 Technical Team -->
                                 <tr>
-                                    <td class="team-row" style="padding:14px 12px; border-bottom:1px solid rgba(154,200,245,0.14);">
+                                    <td class="team-row" data-team="Technical Team" style="padding:14px 12px; border-bottom:1px solid rgba(154,200,245,0.14);">
                                         <table role="presentation" cellpadding="0" cellspacing="0" border="0" width="100%">
                                             <tr>
                                                 <td width="50" valign="top" style="width:50px; padding-right:12px;">
@@ -447,7 +470,7 @@
 
                                 <!-- 03 PR & Outreach -->
                                 <tr>
-                                    <td class="team-row" style="padding:14px 12px; border-bottom:1px solid rgba(154,200,245,0.14);">
+                                    <td class="team-row" data-team="PR & Outreach" style="padding:14px 12px; border-bottom:1px solid rgba(154,200,245,0.14);">
                                         <table role="presentation" cellpadding="0" cellspacing="0" border="0" width="100%">
                                             <tr>
                                                 <td width="50" valign="top" style="width:50px; padding-right:12px;">
@@ -470,7 +493,7 @@
 
                                 <!-- 04 Social Media -->
                                 <tr>
-                                    <td class="team-row" style="padding:14px 12px; border-bottom:1px solid rgba(154,200,245,0.14);">
+                                    <td class="team-row" data-team="Social Media" style="padding:14px 12px; border-bottom:1px solid rgba(154,200,245,0.14);">
                                         <table role="presentation" cellpadding="0" cellspacing="0" border="0" width="100%">
                                             <tr>
                                                 <td width="50" valign="top" style="width:50px; padding-right:12px;">
@@ -493,7 +516,7 @@
 
                                 <!-- 05 Content Team -->
                                 <tr>
-                                    <td class="team-row" style="padding:14px 12px; border-bottom:1px solid rgba(154,200,245,0.14);">
+                                    <td class="team-row" data-team="Content Team" style="padding:14px 12px; border-bottom:1px solid rgba(154,200,245,0.14);">
                                         <table role="presentation" cellpadding="0" cellspacing="0" border="0" width="100%">
                                             <tr>
                                                 <td width="50" valign="top" style="width:50px; padding-right:12px;">
@@ -516,7 +539,7 @@
 
                                 <!-- 06 Design Team -->
                                 <tr>
-                                    <td class="team-row" style="padding:14px 12px; border-bottom:1px solid rgba(154,200,245,0.14);">
+                                    <td class="team-row" data-team="Design Team" style="padding:14px 12px; border-bottom:1px solid rgba(154,200,245,0.14);">
                                         <table role="presentation" cellpadding="0" cellspacing="0" border="0" width="100%">
                                             <tr>
                                                 <td width="50" valign="top" style="width:50px; padding-right:12px;">
@@ -539,7 +562,7 @@
 
                                 <!-- 07 Finance Team -->
                                 <tr>
-                                    <td class="team-row" style="padding:14px 12px;">
+                                    <td class="team-row" data-team="Finance Team" style="padding:14px 12px;">
                                         <table role="presentation" cellpadding="0" cellspacing="0" border="0" width="100%">
                                             <tr>
                                                 <td width="50" valign="top" style="width:50px; padding-right:12px;">
@@ -563,7 +586,7 @@
                             </table>
 
                             <p id="selectedHint" style="margin:14px 0 0 0; font-family:-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; font-size:12px; line-height:18px; color:#95b8dc;">
-                                Explore the teams below and select your preferred team in the application form.
+                                Click any team above to highlight your preference before applying.
                             </p>
 
                         </td>
@@ -594,7 +617,7 @@
                             <!--<![endif]-->
 
                             <p style="margin:14px 0 0 0; font-family:-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; font-size:12px; line-height:18px; color:#d0e3f7;">
-                                <a href="https://forms.gle/2qx6xLak33Xrqma59" target="_blank" style="font-family:Arial,sans-serif; font-size:12px; line-height:18px; color:#d0e3f7; text-decoration:underline;">Open registration form</a>
+                                <button type="button" id="copyFormBtn" class="btn-copy-inline">Copy registration form link</button>
                             </p>
                         </td>
                     </tr>
@@ -686,5 +709,47 @@
             </td>
         </tr>
     </table>
+
+    <script>
+        (function () {
+            var rows = document.querySelectorAll(".team-row");
+            var hint = document.getElementById("selectedHint");
+            var ctaBtn = document.getElementById("ctaApplyBtn");
+
+            rows.forEach(function (row) {
+                row.addEventListener("click", function () {
+                    var name = row.getAttribute("data-team");
+                    var already = row.classList.contains("is-picked");
+                    rows.forEach(function (r) { r.classList.remove("is-picked"); });
+                    if (already) {
+                        if (hint) hint.textContent = "Click any team above to highlight your preference before applying.";
+                        if (ctaBtn) ctaBtn.textContent = "Apply to BitByBit Now \u2192";
+                    } else {
+                        row.classList.add("is-picked");
+                        if (hint) hint.textContent = "Selected preference: " + name + ". Click the button below to apply.";
+                        if (ctaBtn) ctaBtn.textContent = "Apply for " + name + " \u2192";
+                    }
+                });
+            });
+
+            var copyBtn = document.getElementById("copyFormBtn");
+            if (copyBtn) {
+                copyBtn.addEventListener("click", function () {
+                    var url = "https://forms.gle/2qx6xLak33Xrqma59";
+                    if (navigator.clipboard && navigator.clipboard.writeText) {
+                        navigator.clipboard.writeText(url).then(function () {
+                            copyBtn.textContent = "Form link copied";
+                            setTimeout(function () { copyBtn.textContent = "Copy registration form link"; }, 2000);
+                        }).catch(function () {
+                            copyBtn.textContent = url;
+                        });
+                    } else {
+                        copyBtn.textContent = url;
+                    }
+                });
+            }
+        })();
+    </script>
+
 </body>
 </html>

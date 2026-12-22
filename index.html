@@ -1,26 +1,19 @@
 <!DOCTYPE html>
-<html lang="en" xmlns="http://www.w3.org/1999/xhtml" xmlns:v="urn:schemas-microsoft-com:vml" xmlns:o="urn:schemas-microsoft-com:office:office">
+<html lang="en">
 <head>
-    <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
-    <meta name="x-apple-disable-message-reformatting">
-    <meta name="format-detection" content="telephone=no,address=no,email=no,date=no,url=no">
-    <title>BitByBit Club Recruitment | AY 2026-27</title>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="color-scheme" content="light dark">
+<title>BitByBit Club Recruitment | AY 2026-27 — Live Preview</title>
+<style type="text/css">
 
-    <!--[if mso]>
-    <noscript>
-        <xml>
-            <o:OfficeDocumentSettings>
-                <o:AllowPNG/>
-                <o:PixelsPerInch>96</o:PixelsPerInch>
-            </o:OfficeDocumentSettings>
-        </xml>
-    </noscript>
-    <![endif]-->
+        :root {
+            color-scheme: light dark;
+            supported-color-schemes: light dark;
+        }
 
-    <style type="text/css">
-        html, body {
+        html,
+        body {
             margin: 0 !important;
             padding: 0 !important;
             width: 100% !important;
@@ -29,37 +22,47 @@
             color: #132840;
             -webkit-font-smoothing: antialiased;
             -moz-osx-font-smoothing: grayscale;
+            overflow-x: hidden;
         }
+
         * {
             box-sizing: border-box;
             -ms-text-size-adjust: 100%;
             -webkit-text-size-adjust: 100%;
         }
-        table, td {
+
+        table,
+        td {
             mso-table-lspace: 0pt !important;
             mso-table-rspace: 0pt !important;
             border-collapse: collapse;
         }
+
         table {
             border-spacing: 0 !important;
             margin: 0 auto;
         }
+
         img {
             -ms-interpolation-mode: bicubic;
             border: 0;
             outline: none;
             text-decoration: none;
             display: block;
+            max-width: 100%;
+            height: auto;
         }
+
         a {
             text-decoration: none;
         }
-        a:focus-visible,
-        button:focus-visible {
+
+        a:focus-visible {
             outline: 2px solid #245b95;
             outline-offset: 2px;
             border-radius: 4px;
         }
+
         a[x-apple-data-detectors],
         .unstyle-auto-detected-links a,
         .aBn {
@@ -74,16 +77,23 @@
         }
 
         .template-shell {
-            box-shadow: 0 18px 46px rgba(14, 38, 68, 0.14);
+            width: 100%;
+            max-width: 600px;
+            box-shadow: 0 12px 34px rgba(14, 38, 68, 0.12);
         }
 
         .hero-bg {
             background-color: #174070;
             background-image:
-                linear-gradient(to right, rgba(255, 255, 255, 0.045) 1px, transparent 1px),
-                linear-gradient(to bottom, rgba(255, 255, 255, 0.045) 1px, transparent 1px),
+                linear-gradient(to right, rgba(255, 255, 255, 0.04) 1px, transparent 1px),
+                linear-gradient(to bottom, rgba(255, 255, 255, 0.04) 1px, transparent 1px),
                 linear-gradient(140deg, #102f55 0%, #1c4c83 55%, #245b95 100%);
             background-size: 28px 28px, 28px 28px, 100% 100%;
+        }
+
+        .teams-bg {
+            background-color: #0e2847;
+            background-image: linear-gradient(170deg, #0d2644 0%, #12325a 100%);
         }
 
         .cta-bg {
@@ -91,50 +101,8 @@
             background-image: linear-gradient(135deg, #12345d 0%, #1f528c 55%, #245b95 100%);
         }
 
-        .benefit-tile {
-            transition: border-color 0.18s ease, transform 0.18s ease, box-shadow 0.18s ease;
-        }
-        .benefit-tile:hover {
-            border-color: #245b95 !important;
-            transform: translateY(-2px);
-            box-shadow: 0 8px 20px rgba(20, 58, 102, 0.10);
-        }
-
-        .team-row {
-            cursor: pointer;
-            transition: background-color 0.18s ease, border-color 0.18s ease;
-        }
-        .team-row:hover {
-            background-color: #173d6a !important;
-        }
-        .team-row.is-picked {
-            background-color: #194375 !important;
-            box-shadow: inset 3px 0 0 #6cbcf7;
-        }
-
-        .btn-apply-light {
-            transition: transform 0.16s ease, background-color 0.16s ease, box-shadow 0.16s ease;
-            box-shadow: 0 6px 18px rgba(8, 26, 48, 0.28);
-        }
         .btn-apply-light:hover {
             background-color: #eef5fc !important;
-            transform: translateY(-1px);
-            box-shadow: 0 10px 24px rgba(8, 26, 48, 0.34);
-        }
-
-        .btn-copy-inline {
-            background: transparent;
-            border: 0;
-            padding: 0;
-            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
-            font-size: 12px;
-            color: #d0e3f7;
-            text-decoration: underline;
-            text-underline-offset: 2px;
-            cursor: pointer;
-        }
-        .btn-copy-inline:hover {
-            color: #ffffff;
         }
 
         .contact-tel:hover {
@@ -146,42 +114,202 @@
             color: #8cc9f8 !important;
         }
 
-        @media (prefers-reduced-motion: reduce) {
-            .benefit-tile, .team-row, .btn-apply-light {
-                transition: none !important;
+        /* =====================================================
+           DARK MODE SUPPORT (Apple Mail, iOS Mail, Gmail App)
+           ===================================================== */
+        @media (prefers-color-scheme: dark) {
+            html,
+            body,
+            .email-bg {
+                background-color: #091321 !important;
+                color: #F4F7FB !important;
             }
-            .benefit-tile:hover, .btn-apply-light:hover {
-                transform: none !important;
+
+            .template-shell {
+                background-color: #111F30 !important;
+                border-color: #2B4058 !important;
+                box-shadow: none !important;
+            }
+
+            .dm-card-surface {
+                background-color: #111F30 !important;
+            }
+
+            .dm-secondary-surface {
+                background-color: #172A40 !important;
+                border-color: #2B4058 !important;
+            }
+
+            .dm-heading {
+                color: #F4F7FB !important;
+            }
+
+            .dm-body {
+                color: #B8C6D8 !important;
+            }
+
+            .dm-accent {
+                color: #55A7EA !important;
+            }
+
+            .dm-accent-bar {
+                background-color: #55A7EA !important;
+            }
+
+            .dm-rule {
+                background-color: #2B4058 !important;
+                border-color: #2B4058 !important;
+            }
+
+            .dm-divider {
+                border-right-color: #2B4058 !important;
+            }
+
+            .dm-divider-line {
+                background-color: #2B4058 !important;
+            }
+
+            .dm-tel {
+                color: #8AC8F8 !important;
+            }
+
+            .dm-hero-bg {
+                background-color: #0D2038 !important;
+                background-image: linear-gradient(140deg, #09192C 0%, #102B4A 58%, #163B66 100%) !important;
+                background-size: 100% 100% !important;
+            }
+
+            .dm-teams-bg {
+                background-color: #0B192B !important;
+                background-image: linear-gradient(170deg, #0B192B 0%, #0F233C 100%) !important;
+            }
+
+            .dm-cta-bg {
+                background-color: #132C4A !important;
+                background-image: linear-gradient(135deg, #0E223A 0%, #16365B 55%, #1D4573 100%) !important;
+                border-top-color: #2B4058 !important;
+            }
+
+            .dm-btn {
+                background-color: #F4F7FB !important;
+                color: #091321 !important;
+            }
+
+            .dm-footer-bg {
+                background-color: #07101C !important;
+                border-top-color: #1F3247 !important;
             }
         }
 
+        /* =====================================================
+           OUTLOOK.COM / OUTLOOK APP DARK MODE ([data-ogsc]/[data-ogsb])
+           ===================================================== */
+        [data-ogsb] .email-bg {
+            background-color: #091321 !important;
+        }
+
+        [data-ogsb] .template-shell,
+        [data-ogsb] .dm-card-surface {
+            background-color: #111F30 !important;
+            border-color: #2B4058 !important;
+        }
+
+        [data-ogsb] .dm-secondary-surface {
+            background-color: #172A40 !important;
+            border-color: #2B4058 !important;
+        }
+
+        [data-ogsc] .dm-heading {
+            color: #F4F7FB !important;
+        }
+
+        [data-ogsc] .dm-body {
+            color: #B8C6D8 !important;
+        }
+
+        [data-ogsc] .dm-accent {
+            color: #55A7EA !important;
+        }
+
+        [data-ogsc] .dm-tel {
+            color: #8AC8F8 !important;
+        }
+
+        [data-ogsb] .dm-hero-bg {
+            background-color: #0D2038 !important;
+        }
+
+        [data-ogsb] .dm-teams-bg {
+            background-color: #0B192B !important;
+        }
+
+        [data-ogsb] .dm-cta-bg {
+            background-color: #132C4A !important;
+        }
+
+        [data-ogsb] .dm-btn {
+            background-color: #F4F7FB !important;
+        }
+
+        [data-ogsc] .dm-btn {
+            color: #091321 !important;
+        }
+
+        [data-ogsb] .dm-footer-bg {
+            background-color: #07101C !important;
+        }
+
+        /* =====================================================
+           MOBILE RESPONSIVE (320px – 620px)
+           ===================================================== */
         @media screen and (max-width: 620px) {
             .outer-pad {
-                padding: 12px 10px 24px 10px !important;
+                padding: 10px 8px 18px 8px !important;
             }
+
             .template-shell {
                 width: 100% !important;
                 max-width: 100% !important;
                 border-radius: 12px !important;
             }
+
             .pad-x {
-                padding-left: 20px !important;
-                padding-right: 20px !important;
+                padding-left: 18px !important;
+                padding-right: 18px !important;
             }
+
             .hero-pad {
-                padding: 26px 20px 30px 20px !important;
+                padding: 24px 18px 26px 18px !important;
             }
+
             .hero-title {
-                font-size: 27px !important;
-                line-height: 33px !important;
+                font-size: 25px !important;
+                line-height: 31px !important;
             }
+
+            .hero-subtitle {
+                font-size: 15px !important;
+                line-height: 22px !important;
+            }
+
+            .section-heading {
+                font-size: 20px !important;
+                line-height: 26px !important;
+            }
+
             .stack-col {
                 display: block !important;
                 width: 100% !important;
                 max-width: 100% !important;
+                padding-left: 0 !important;
                 padding-right: 0 !important;
                 border-right: 0 !important;
             }
+
+            .benefit-card {
+                padding: 18px !important;
+            }
+
             .stack-gap {
                 display: block !important;
                 width: 100% !important;
@@ -189,43 +317,213 @@
                 line-height: 12px !important;
                 font-size: 12px !important;
             }
+
             .people-divider {
                 display: block !important;
                 width: 100% !important;
                 height: 1px !important;
                 background-color: #dce6f1 !important;
-                margin: 20px 0 !important;
+                margin: 18px 0 !important;
             }
+
             .people-pad-left {
                 padding-left: 0 !important;
             }
+
             .full-btn {
                 display: block !important;
                 width: 100% !important;
                 text-align: center !important;
+                padding-left: 18px !important;
+                padding-right: 18px !important;
             }
+
+            .team-row-cell {
+                padding: 13px 10px !important;
+            }
+
+            .team-badge {
+                display: inline-block !important;
+                padding-left: 0 !important;
+                padding-top: 2px !important;
+            }
+
             .footer-col {
                 display: block !important;
                 width: 100% !important;
                 text-align: left !important;
-                padding-top: 10px !important;
+                white-space: normal !important;
+                padding-top: 8px !important;
             }
+
+            .footer-col-first {
+                padding-top: 0 !important;
+            }
+
             .hide-mobile {
                 display: none !important;
+                max-height: 0 !important;
+                overflow: hidden !important;
             }
         }
-    </style>
+
+        @media screen and (max-width: 480px) {
+            .contact-person-col {
+                display: block !important;
+                width: 100% !important;
+                padding-right: 0 !important;
+                padding-bottom: 12px !important;
+            }
+
+            .contact-person-col-last {
+                padding-bottom: 0 !important;
+            }
+
+            .pad-x {
+                padding-left: 16px !important;
+                padding-right: 16px !important;
+            }
+
+            .hero-pad {
+                padding: 22px 16px 24px 16px !important;
+            }
+
+            .hero-title {
+                font-size: 23px !important;
+                line-height: 29px !important;
+            }
+        }
+    
+
+  /* Minimal live preview bar (strictly outside the email card) */
+  .preview-toolbar {
+    position: sticky;
+    top: 0;
+    z-index: 50;
+    background-color: #0a1f38;
+    border-bottom: 1px solid #2b4058;
+    padding: 10px 14px;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+  }
+  .preview-toolbar-inner {
+    max-width: 600px;
+    margin: 0 auto;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+  }
+  .preview-toolbar-label {
+    font-size: 12px;
+    font-weight: 600;
+    color: #e6f0fa;
+  }
+  .preview-toolbar-actions {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+  }
+  .preview-btn {
+    appearance: none;
+    border: 1px solid #35547a;
+    background-color: #132c4a;
+    color: #f4f7fb;
+    font-size: 12px;
+    font-weight: 600;
+    padding: 5px 11px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-family: inherit;
+    white-space: nowrap;
+  }
+  .preview-btn.active {
+    background-color: #55A7EA;
+    border-color: #55A7EA;
+    color: #091321;
+  }
+
+  /* Manual Dark Preview class mirroring prefers-color-scheme: dark */
+  body.force-dark,
+  body.force-dark .email-bg {
+    background-color: #091321 !important;
+    color: #F4F7FB !important;
+  }
+  body.force-dark .template-shell {
+    background-color: #111F30 !important;
+    border-color: #2B4058 !important;
+    box-shadow: none !important;
+  }
+  body.force-dark .dm-card-surface {
+    background-color: #111F30 !important;
+  }
+  body.force-dark .dm-secondary-surface {
+    background-color: #172A40 !important;
+    border-color: #2B4058 !important;
+  }
+  body.force-dark .dm-heading {
+    color: #F4F7FB !important;
+  }
+  body.force-dark .dm-body {
+    color: #B8C6D8 !important;
+  }
+  body.force-dark .dm-accent {
+    color: #55A7EA !important;
+  }
+  body.force-dark .dm-accent-bar {
+    background-color: #55A7EA !important;
+  }
+  body.force-dark .dm-rule {
+    background-color: #2B4058 !important;
+  }
+  body.force-dark .dm-divider {
+    border-right-color: #2B4058 !important;
+  }
+  body.force-dark .dm-divider-line {
+    background-color: #2B4058 !important;
+  }
+  body.force-dark .dm-tel {
+    color: #8AC8F8 !important;
+  }
+  body.force-dark .dm-hero-bg {
+    background-color: #0D2038 !important;
+    background-image: linear-gradient(140deg, #09192C 0%, #102B4A 58%, #163B66 100%) !important;
+    background-size: 100% 100% !important;
+  }
+  body.force-dark .dm-teams-bg {
+    background-color: #0B192B !important;
+    background-image: linear-gradient(170deg, #0B192B 0%, #0F233C 100%) !important;
+  }
+  body.force-dark .dm-cta-bg {
+    background-color: #132C4A !important;
+    background-image: linear-gradient(135deg, #0E223A 0%, #16365B 55%, #1D4573 100%) !important;
+    border-top-color: #2B4058 !important;
+  }
+  body.force-dark .dm-btn {
+    background-color: #F4F7FB !important;
+    color: #091321 !important;
+  }
+  body.force-dark .dm-footer-bg {
+    background-color: #07101C !important;
+    border-top-color: #1F3247 !important;
+  }
+</style>
 </head>
-<body width="100%" style="margin:0; padding:0 !important; mso-line-height-rule:exactly; background-color:#e4ecf4; font-family:-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;">
-
-    <!-- Inbox preheader -->
-    <div style="display:none; font-size:1px; line-height:1px; max-height:0; max-width:0; opacity:0; overflow:hidden; mso-hide:all;">
-        BitByBit Club is recruiting for Core Team AY 2026-27 across 7 teams. Build. Innovate. Lead.
+<body class="email-bg">
+  <div class="preview-toolbar">
+    <div class="preview-toolbar-inner">
+      <div class="preview-toolbar-label">BitByBit Recruitment Email &middot; Live Preview</div>
+      <div class="preview-toolbar-actions">
+        <button type="button" class="preview-btn active" id="btnLight" onclick="setTheme('light')">Light</button>
+        <button type="button" class="preview-btn" id="btnDark" onclick="setTheme('dark')">Dark</button>
+      </div>
     </div>
+  </div>
 
-    <table role="presentation" cellpadding="0" cellspacing="0" border="0" width="100%" bgcolor="#e4ecf4" style="background-color:#e4ecf4; width:100%;">
+<table role="presentation" cellpadding="0" cellspacing="0" border="0" width="100%" bgcolor="#e4ecf4" class="email-bg"
+        style="width:100%; background-color:#e4ecf4; table-layout:fixed;">
         <tr>
-            <td align="center" valign="top" class="outer-pad" style="padding:28px 14px 40px 14px;">
+            <td align="center" valign="top" class="outer-pad" style="padding:20px 12px 28px 12px;">
 
                 <!--[if (gte mso 9)|(IE)]>
                 <table role="presentation" align="center" border="0" cellspacing="0" cellpadding="0" width="600">
@@ -233,56 +531,62 @@
                 <td align="center" valign="top" width="600">
                 <![endif]-->
 
-                <!-- MAIN 600PX TEMPLATE CONTAINER -->
-                <table role="presentation" cellpadding="0" cellspacing="0" border="0" width="100%" class="template-shell" bgcolor="#ffffff" style="max-width:600px; width:100%; background-color:#ffffff; border:1px solid #c9d8e8; border-radius:14px; overflow:hidden;">
+                <!-- MAIN 600PX EMAIL CARD -->
+                <table role="presentation" cellpadding="0" cellspacing="0" border="0" width="100%"
+                    class="template-shell dm-card-surface" bgcolor="#ffffff"
+                    style="width:100%; max-width:600px; margin:0 auto; background-color:#ffffff; border:1px solid #c9d8e8; border-radius:14px; overflow:hidden; table-layout:fixed;">
 
                     <!-- TOP LOGO-BLUE BAR -->
                     <tr>
-                        <td bgcolor="#245b95" style="height:5px; line-height:5px; font-size:0; background:linear-gradient(90deg, #102f55 0%, #245b95 60%, #4e9be0 100%);">&nbsp;</td>
+                        <td bgcolor="#245b95" class="dm-accent-bar"
+                            style="height:5px; line-height:5px; font-size:0; background-color:#245b95; background-image:linear-gradient(90deg, #102f55 0%, #245b95 58%, #55A7EA 100%);">&nbsp;</td>
                     </tr>
 
                     <!-- ====================================================
                          HERO HEADER
                          ==================================================== -->
                     <tr>
-                        <td bgcolor="#174070" class="hero-pad hero-bg" style="background-color:#174070; padding:30px 36px 34px 36px;">
+                        <td bgcolor="#174070" class="hero-pad hero-bg dm-hero-bg"
+                            style="background-color:#174070; padding:28px 32px 30px 32px;">
 
-                            <!-- Brand row -->
-                            <table role="presentation" cellpadding="0" cellspacing="0" border="0" width="100%" style="margin-bottom:28px;">
+                            <!-- Brand row (strictly full-width, no float/align overflow) -->
+                            <table role="presentation" cellpadding="0" cellspacing="0" border="0" width="100%"
+                                style="width:100%; margin-bottom:24px;">
                                 <tr>
-                                    <td align="left" valign="middle">
-                                        <table role="presentation" cellpadding="0" cellspacing="0" border="0" align="left">
+                                    <td align="left" valign="middle" width="56" style="width:56px; padding-right:12px;">
+                                        <table role="presentation" cellpadding="0" cellspacing="0" border="0" width="44" bgcolor="#ffffff"
+                                            style="width:44px; background-color:#ffffff; border-radius:10px; overflow:hidden;">
                                             <tr>
-                                                <td valign="middle" width="46" style="width:46px; padding-right:12px;">
-                                                    <div style="width:44px; height:44px; background-color:#ffffff; border-radius:10px; overflow:hidden; box-shadow:0 4px 12px rgba(8, 26, 48, 0.28);">
-                                                        <img src="https://bitbybit24.github.io/bitbybit_recruitment/logo_Bit.jpg" alt="BitByBit Club logo" width="44" height="44" border="0" style="display:block; width:44px; height:44px; object-fit:cover;">
-                                                    </div>
-                                                </td>
-                                                <td valign="middle">
-                                                    <p style="margin:0; font-family:-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; font-size:16px; line-height:20px; font-weight:700; color:#ffffff; letter-spacing:-0.2px;">BitByBit Club</p>
-                                                    <p style="margin:1px 0 0 0; font-family:-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; font-size:11px; line-height:14px; font-weight:500; color:#b7d6f5; letter-spacing:0.6px; text-transform:uppercase;">VIT Bhopal</p>
+                                                <td align="center" valign="middle" width="44" height="44" style="width:44px; height:44px; padding:0;">
+                                                    <img src="https://bitbybit24.github.io/bitbybit_recruitment/logo_Bit.jpg"
+                                                        alt="BitByBit Club logo" width="44" height="44" border="0"
+                                                        style="display:block; width:44px; height:44px; max-width:44px; border-radius:10px; object-fit:cover;">
                                                 </td>
                                             </tr>
                                         </table>
                                     </td>
-                                    <td align="right" valign="middle">
-                                        <p style="margin:0; font-family:-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; font-size:11px; line-height:14px; font-weight:600; color:#d2e6fa; letter-spacing:1.1px; text-transform:uppercase;">AY 2026&ndash;27</p>
+                                    <td align="left" valign="middle">
+                                        <p style="margin:0; font-family:-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; font-size:16px; line-height:20px; font-weight:700; color:#ffffff; letter-spacing:-0.2px;">BitByBit Club</p>
+                                        <p style="margin:2px 0 0 0; font-family:-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; font-size:11px; line-height:14px; font-weight:500; color:#b7d6f5; letter-spacing:0.6px; text-transform:uppercase;">VIT Bhopal</p>
+                                    </td>
+                                    <td align="right" valign="middle" width="90" style="width:90px;">
+                                        <p style="margin:0; font-family:-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; font-size:11px; line-height:14px; font-weight:600; color:#d2e6fa; letter-spacing:0.9px; text-transform:uppercase; white-space:nowrap;">AY 2026&ndash;27</p>
                                     </td>
                                 </tr>
                             </table>
 
                             <!-- Headline + subtle 3-bar logo accent -->
-                            <table role="presentation" cellpadding="0" cellspacing="0" border="0" width="100%">
+                            <table role="presentation" cellpadding="0" cellspacing="0" border="0" width="100%" style="width:100%;">
                                 <tr>
                                     <td valign="bottom" align="left">
-                                        <p style="margin:0 0 10px 0; font-family:-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; font-size:11px; line-height:14px; font-weight:700; color:#9cccf8; letter-spacing:1.6px; text-transform:uppercase;">Core Team Recruitment</p>
-                                        <h1 class="hero-title" style="margin:0 0 12px 0; font-family:-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; font-size:32px; line-height:38px; font-weight:700; color:#ffffff; letter-spacing:-0.6px;">BitByBit Club is Recruiting!</h1>
-                                        <p style="margin:0 0 24px 0; font-family:-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; font-size:16px; line-height:24px; color:#dceaf8; max-width:420px;">This is your chance to build, innovate, and lead with us.</p>
+                                        <p style="margin:0 0 10px 0; font-family:-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; font-size:11px; line-height:14px; font-weight:700; color:#9cccf8; letter-spacing:1.5px; text-transform:uppercase;">Core Team Recruitment</p>
+                                        <h1 class="hero-title" style="margin:0 0 10px 0; font-family:-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; font-size:31px; line-height:37px; font-weight:700; color:#ffffff; letter-spacing:-0.6px;">BitByBit Club is Recruiting!</h1>
+                                        <p class="hero-subtitle" style="margin:0 0 22px 0; font-family:-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; font-size:16px; line-height:24px; color:#dceaf8;">This is your chance to build, innovate, and lead with us.</p>
 
                                         <!--[if mso]>
                                         <v:roundrect xmlns:v="urn:schemas-microsoft-com:vml" xmlns:w="urn:schemas-microsoft-com:office:word"
                                             href="https://forms.gle/2qx6xLak33Xrqma59"
-                                            style="height:44px;v-text-anchor:middle;width:228px;" arcsize="18%" stroke="f" fillcolor="#FFFFFF">
+                                            style="height:44px;v-text-anchor:middle;width:230px;" arcsize="18%" stroke="f" fillcolor="#FFFFFF">
                                             <w:anchorlock/>
                                             <center style="color:#143A66;font-family:Arial,sans-serif;font-size:14px;font-weight:bold;">
                                                 Apply to BitByBit Now
@@ -290,23 +594,25 @@
                                         </v:roundrect>
                                         <![endif]-->
                                         <!--[if !mso]><!-->
-                                        <a href="https://forms.gle/2qx6xLak33Xrqma59" target="_blank" rel="noopener noreferrer" class="full-btn btn-apply-light" style="display:inline-block; background-color:#ffffff; color:#143a66; font-family:-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; font-size:14px; line-height:18px; font-weight:700; padding:13px 26px; border-radius:8px;">
+                                        <a href="https://forms.gle/2qx6xLak33Xrqma59" target="_blank" rel="noopener noreferrer"
+                                            class="full-btn btn-apply-light dm-btn"
+                                            style="display:inline-block; background-color:#ffffff; color:#143a66; font-family:-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; font-size:14px; line-height:18px; font-weight:700; padding:13px 26px; border-radius:8px; text-decoration:none;">
                                             Apply to BitByBit Now &nbsp;&rarr;
                                         </a>
                                         <!--<![endif]-->
                                     </td>
-                                    <td valign="bottom" align="right" width="76" class="hide-mobile" style="width:76px; padding-left:16px;">
-                                        <!-- Ascending 3-bar mark echoed from logo_Bit.jpg -->
+                                    <td valign="bottom" align="right" width="74" class="hide-mobile" style="width:74px; padding-left:16px;">
+                                        <!-- Subtle 3-bar accent echoed from BitByBit logo -->
                                         <table role="presentation" cellpadding="0" cellspacing="0" border="0" align="right" aria-hidden="true">
                                             <tr>
-                                                <td valign="bottom" style="padding-right:6px;">
-                                                    <div style="width:14px; height:32px; background-color:rgba(255,255,255,0.22); border-radius:4px; font-size:0; line-height:0;">&nbsp;</div>
+                                                <td valign="bottom" style="padding-right:5px;">
+                                                    <div style="width:13px; height:28px; background-color:#4b78a8; border-radius:4px; font-size:0; line-height:0;">&nbsp;</div>
                                                 </td>
-                                                <td valign="bottom" style="padding-right:6px;">
-                                                    <div style="width:14px; height:52px; background-color:rgba(255,255,255,0.40); border-radius:4px; font-size:0; line-height:0;">&nbsp;</div>
+                                                <td valign="bottom" style="padding-right:5px;">
+                                                    <div style="width:13px; height:48px; background-color:#72a5d6; border-radius:4px; font-size:0; line-height:0;">&nbsp;</div>
                                                 </td>
                                                 <td valign="bottom">
-                                                    <div style="width:14px; height:76px; background-color:rgba(255,255,255,0.72); border-radius:4px; font-size:0; line-height:0;">&nbsp;</div>
+                                                    <div style="width:13px; height:70px; background-color:#b5d7f5; border-radius:4px; font-size:0; line-height:0;">&nbsp;</div>
                                                 </td>
                                             </tr>
                                         </table>
@@ -318,15 +624,17 @@
                     </tr>
 
                     <!-- ====================================================
-                         INTRO STATEMENT (Editorial pull-quote accent)
+                         INTRO STATEMENT
                          ==================================================== -->
                     <tr>
-                        <td class="pad-x" style="padding:32px 36px 26px 36px; background-color:#ffffff;">
-                            <table role="presentation" cellpadding="0" cellspacing="0" border="0" width="100%">
+                        <td class="pad-x dm-card-surface" bgcolor="#ffffff" style="padding:28px 32px 22px 32px; background-color:#ffffff;">
+                            <table role="presentation" cellpadding="0" cellspacing="0" border="0" width="100%" style="width:100%;">
                                 <tr>
-                                    <td width="3" bgcolor="#245b95" style="width:3px; background-color:#245b95; border-radius:2px; font-size:0; line-height:0;">&nbsp;</td>
-                                    <td style="padding-left:18px;">
-                                        <p style="margin:0; font-family:-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; font-size:16px; line-height:26px; color:#233b56;">What if you had a space to bring your ideas to life? What if you could master not just your craft, but the art of leading a project from idea to impact?</p>
+                                    <td width="3" bgcolor="#245b95" class="dm-accent-bar"
+                                        style="width:3px; background-color:#245b95; border-radius:2px; font-size:0; line-height:0;">&nbsp;</td>
+                                    <td style="padding-left:16px;">
+                                        <p class="dm-body" style="margin:0; font-family:-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; font-size:15px; line-height:24px; color:#233b56;">
+                                            What if you had a space to bring your ideas to life? What if you could master not just your craft, but the art of leading a project from idea to impact?</p>
                                     </td>
                                 </tr>
                             </table>
@@ -334,66 +642,98 @@
                     </tr>
 
                     <!-- ====================================================
-                         WHY JOIN US (Crisp 2x2 Grid with Dark-Blue Icon Chips)
+                         WHY JOIN US (2x2 Balanced Grid)
                          ==================================================== -->
                     <tr>
-                        <td class="pad-x" style="padding:8px 36px 36px 36px; background-color:#ffffff;">
+                        <td class="pad-x dm-card-surface" bgcolor="#ffffff" style="padding:6px 32px 30px 32px; background-color:#ffffff;">
 
-                            <!-- Editorial section heading with rule -->
-                            <table role="presentation" cellpadding="0" cellspacing="0" border="0" width="100%" style="margin-bottom:20px;">
+                            <!-- Section header -->
+                            <table role="presentation" cellpadding="0" cellspacing="0" border="0" width="100%" style="width:100%; margin-bottom:18px;">
                                 <tr>
-                                    <td valign="middle" width="1%" style="white-space:nowrap; padding-right:14px;">
-                                        <p style="margin:0 0 2px 0; font-family:-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; font-size:10px; line-height:13px; font-weight:700; color:#245b95; letter-spacing:1.4px; text-transform:uppercase;">01 &nbsp;Overview</p>
-                                        <h2 style="margin:0; font-family:-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; font-size:22px; line-height:28px; font-weight:700; color:#112842; letter-spacing:-0.4px;">Why Join Us?</h2>
+                                    <td valign="middle" width="150" style="width:150px; padding-right:12px;">
+                                        <p class="dm-accent" style="margin:0 0 2px 0; font-family:-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; font-size:10px; line-height:13px; font-weight:700; color:#245b95; letter-spacing:1.4px; text-transform:uppercase;">01 &nbsp;Overview</p>
+                                        <h2 class="section-heading dm-heading" style="margin:0; font-family:-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; font-size:21px; line-height:27px; font-weight:700; color:#112842; letter-spacing:-0.4px;">Why Join Us?</h2>
                                     </td>
-                                    <td valign="bottom" style="padding-bottom:8px;">
-                                        <div style="height:1px; background-color:#d6e2ef; font-size:0; line-height:0;">&nbsp;</div>
+                                    <td valign="bottom" style="padding-bottom:7px;">
+                                        <div class="dm-rule" style="height:1px; background-color:#d6e2ef; font-size:0; line-height:0;">&nbsp;</div>
                                     </td>
                                 </tr>
                             </table>
 
                             <!-- Row 1 -->
-                            <table role="presentation" cellpadding="0" cellspacing="0" border="0" width="100%" style="margin-bottom:12px;">
+                            <table role="presentation" cellpadding="0" cellspacing="0" border="0" width="100%" style="width:100%; margin-bottom:12px; table-layout:fixed;">
                                 <tr>
-                                    <td width="48.5%" valign="top" class="stack-col benefit-tile" bgcolor="#f7fafd" style="width:48.5%; background-color:#f7fafd; border:1px solid #d6e2ef; border-radius:10px; padding:18px;">
-                                        <div style="width:40px; height:40px; border-radius:9px; background:linear-gradient(145deg, #102f55 0%, #245b95 100%); background-color:#174070; padding:9px; margin-bottom:12px;">
-                                            <img src="https://bitbybit24.github.io/bitbybit_recruitment/assets/icons/icon-code.png" alt="Technical Skills" width="22" height="22" border="0" style="display:block; width:22px; height:22px;">
-                                        </div>
-                                        <h3 style="margin:0 0 5px 0; font-family:-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; font-size:15px; line-height:20px; font-weight:700; color:#112842;">Technical Skills</h3>
-                                        <p style="margin:0; font-family:-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; font-size:13px; line-height:20px; color:#455d78;">Master cutting-edge technologies and coding practices on real projects.</p>
+                                    <td width="48.5%" valign="top" class="stack-col benefit-card dm-secondary-surface" bgcolor="#f7fafd"
+                                        style="width:48.5%; background-color:#f7fafd; border:1px solid #d6e2ef; border-radius:10px; padding:18px;">
+                                        <table role="presentation" cellpadding="0" cellspacing="0" border="0" width="40" bgcolor="#174070"
+                                            style="width:40px; margin:0 0 12px 0; background-color:#174070; background-image:linear-gradient(145deg, #102f55 0%, #245b95 100%); border-radius:9px;">
+                                            <tr>
+                                                <td align="center" valign="middle" width="40" height="40" style="width:40px; height:40px; padding:0;">
+                                                    <img src="https://bitbybit24.github.io/bitbybit_recruitment/assets/icons/icon-code.png"
+                                                        alt="Technical Skills icon" width="22" height="22" border="0"
+                                                        style="display:block; width:22px; height:22px; margin:0 auto;">
+                                                </td>
+                                            </tr>
+                                        </table>
+                                        <h3 class="dm-heading" style="margin:0 0 5px 0; font-family:-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; font-size:15px; line-height:20px; font-weight:700; color:#112842;">Technical Skills</h3>
+                                        <p class="dm-body" style="margin:0; font-family:-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; font-size:13px; line-height:20px; color:#455d78;">Master cutting-edge technologies and coding practices on real projects.</p>
                                     </td>
 
                                     <td width="3%" class="stack-gap" style="width:3%; font-size:0; line-height:0;">&nbsp;</td>
 
-                                    <td width="48.5%" valign="top" class="stack-col benefit-tile" bgcolor="#f7fafd" style="width:48.5%; background-color:#f7fafd; border:1px solid #d6e2ef; border-radius:10px; padding:18px;">
-                                        <div style="width:40px; height:40px; border-radius:9px; background:linear-gradient(145deg, #102f55 0%, #245b95 100%); background-color:#174070; padding:9px; margin-bottom:12px;">
-                                            <img src="https://bitbybit24.github.io/bitbybit_recruitment/assets/icons/icon-network.png" alt="Networking" width="22" height="22" border="0" style="display:block; width:22px; height:22px;">
-                                        </div>
-                                        <h3 style="margin:0 0 5px 0; font-family:-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; font-size:15px; line-height:20px; font-weight:700; color:#112842;">Networking</h3>
-                                        <p style="margin:0; font-family:-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; font-size:13px; line-height:20px; color:#455d78;">Connect with industry professionals, mentors, and passionate peers.</p>
+                                    <td width="48.5%" valign="top" class="stack-col benefit-card dm-secondary-surface" bgcolor="#f7fafd"
+                                        style="width:48.5%; background-color:#f7fafd; border:1px solid #d6e2ef; border-radius:10px; padding:18px;">
+                                        <table role="presentation" cellpadding="0" cellspacing="0" border="0" width="40" bgcolor="#174070"
+                                            style="width:40px; margin:0 0 12px 0; background-color:#174070; background-image:linear-gradient(145deg, #102f55 0%, #245b95 100%); border-radius:9px;">
+                                            <tr>
+                                                <td align="center" valign="middle" width="40" height="40" style="width:40px; height:40px; padding:0;">
+                                                    <img src="https://bitbybit24.github.io/bitbybit_recruitment/assets/icons/icon-network.png"
+                                                        alt="Networking icon" width="22" height="22" border="0"
+                                                        style="display:block; width:22px; height:22px; margin:0 auto;">
+                                                </td>
+                                            </tr>
+                                        </table>
+                                        <h3 class="dm-heading" style="margin:0 0 5px 0; font-family:-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; font-size:15px; line-height:20px; font-weight:700; color:#112842;">Networking</h3>
+                                        <p class="dm-body" style="margin:0; font-family:-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; font-size:13px; line-height:20px; color:#455d78;">Connect with industry professionals, mentors, and passionate peers.</p>
                                     </td>
                                 </tr>
                             </table>
 
                             <!-- Row 2 -->
-                            <table role="presentation" cellpadding="0" cellspacing="0" border="0" width="100%">
+                            <table role="presentation" cellpadding="0" cellspacing="0" border="0" width="100%" style="width:100%; table-layout:fixed;">
                                 <tr>
-                                    <td width="48.5%" valign="top" class="stack-col benefit-tile" bgcolor="#f7fafd" style="width:48.5%; background-color:#f7fafd; border:1px solid #d6e2ef; border-radius:10px; padding:18px;">
-                                        <div style="width:40px; height:40px; border-radius:9px; background:linear-gradient(145deg, #102f55 0%, #245b95 100%); background-color:#174070; padding:9px; margin-bottom:12px;">
-                                            <img src="https://bitbybit24.github.io/bitbybit_recruitment/assets/icons/icon-rocket.png" alt="Project Experience" width="22" height="22" border="0" style="display:block; width:22px; height:22px;">
-                                        </div>
-                                        <h3 style="margin:0 0 5px 0; font-family:-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; font-size:15px; line-height:20px; font-weight:700; color:#112842;">Project Experience</h3>
-                                        <p style="margin:0; font-family:-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; font-size:13px; line-height:20px; color:#455d78;">Build real-world projects and add impactful work to your portfolio.</p>
+                                    <td width="48.5%" valign="top" class="stack-col benefit-card dm-secondary-surface" bgcolor="#f7fafd"
+                                        style="width:48.5%; background-color:#f7fafd; border:1px solid #d6e2ef; border-radius:10px; padding:18px;">
+                                        <table role="presentation" cellpadding="0" cellspacing="0" border="0" width="40" bgcolor="#174070"
+                                            style="width:40px; margin:0 0 12px 0; background-color:#174070; background-image:linear-gradient(145deg, #102f55 0%, #245b95 100%); border-radius:9px;">
+                                            <tr>
+                                                <td align="center" valign="middle" width="40" height="40" style="width:40px; height:40px; padding:0;">
+                                                    <img src="https://bitbybit24.github.io/bitbybit_recruitment/assets/icons/icon-rocket.png"
+                                                        alt="Project Experience icon" width="22" height="22" border="0"
+                                                        style="display:block; width:22px; height:22px; margin:0 auto;">
+                                                </td>
+                                            </tr>
+                                        </table>
+                                        <h3 class="dm-heading" style="margin:0 0 5px 0; font-family:-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; font-size:15px; line-height:20px; font-weight:700; color:#112842;">Project Experience</h3>
+                                        <p class="dm-body" style="margin:0; font-family:-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; font-size:13px; line-height:20px; color:#455d78;">Build real-world projects and add impactful work to your portfolio.</p>
                                     </td>
 
                                     <td width="3%" class="stack-gap" style="width:3%; font-size:0; line-height:0;">&nbsp;</td>
 
-                                    <td width="48.5%" valign="top" class="stack-col benefit-tile" bgcolor="#f7fafd" style="width:48.5%; background-color:#f7fafd; border:1px solid #d6e2ef; border-radius:10px; padding:18px;">
-                                        <div style="width:40px; height:40px; border-radius:9px; background:linear-gradient(145deg, #102f55 0%, #245b95 100%); background-color:#174070; padding:9px; margin-bottom:12px;">
-                                            <img src="https://bitbybit24.github.io/bitbybit_recruitment/assets/icons/icon-leadership.png" alt="Leadership Skills" width="22" height="22" border="0" style="display:block; width:22px; height:22px;">
-                                        </div>
-                                        <h3 style="margin:0 0 5px 0; font-family:-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; font-size:15px; line-height:20px; font-weight:700; color:#112842;">Leadership Skills</h3>
-                                        <p style="margin:0; font-family:-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; font-size:13px; line-height:20px; color:#455d78;">Get the chance to lead projects from idea to impact and manage dynamic teams.</p>
+                                    <td width="48.5%" valign="top" class="stack-col benefit-card dm-secondary-surface" bgcolor="#f7fafd"
+                                        style="width:48.5%; background-color:#f7fafd; border:1px solid #d6e2ef; border-radius:10px; padding:18px;">
+                                        <table role="presentation" cellpadding="0" cellspacing="0" border="0" width="40" bgcolor="#174070"
+                                            style="width:40px; margin:0 0 12px 0; background-color:#174070; background-image:linear-gradient(145deg, #102f55 0%, #245b95 100%); border-radius:9px;">
+                                            <tr>
+                                                <td align="center" valign="middle" width="40" height="40" style="width:40px; height:40px; padding:0;">
+                                                    <img src="https://bitbybit24.github.io/bitbybit_recruitment/assets/icons/icon-leadership.png"
+                                                        alt="Leadership Skills icon" width="22" height="22" border="0"
+                                                        style="display:block; width:22px; height:22px; margin:0 auto;">
+                                                </td>
+                                            </tr>
+                                        </table>
+                                        <h3 class="dm-heading" style="margin:0 0 5px 0; font-family:-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; font-size:15px; line-height:20px; font-weight:700; color:#112842;">Leadership Skills</h3>
+                                        <p class="dm-body" style="margin:0; font-family:-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; font-size:13px; line-height:20px; color:#455d78;">Get the chance to lead projects from idea to impact and manage dynamic teams.</p>
                                     </td>
                                 </tr>
                             </table>
@@ -402,44 +742,53 @@
                     </tr>
 
                     <!-- ====================================================
-                         CORE TEAMS ROSTER (Structured Dark Cobalt Rows — all 7 balanced!)
+                         CORE TEAMS DIRECTORY (Static, All 7 Teams)
                          ==================================================== -->
                     <tr>
-                        <td bgcolor="#0e2847" class="pad-x" style="background-color:#0e2847; background-image:linear-gradient(170deg, #0d2644 0%, #12325a 100%); padding:34px 36px 32px 36px;">
+                        <td bgcolor="#0e2847" class="pad-x teams-bg dm-teams-bg"
+                            style="background-color:#0e2847; padding:30px 32px 28px 32px;">
 
-                            <table role="presentation" cellpadding="0" cellspacing="0" border="0" width="100%" style="margin-bottom:18px;">
+                            <table role="presentation" cellpadding="0" cellspacing="0" border="0" width="100%" style="width:100%; margin-bottom:16px;">
                                 <tr>
                                     <td valign="bottom" align="left">
-                                        <p style="margin:0 0 2px 0; font-family:-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; font-size:10px; line-height:13px; font-weight:700; color:#86c2f5; letter-spacing:1.4px; text-transform:uppercase;">02 &nbsp;Teams</p>
-                                        <h2 style="margin:0; font-family:-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; font-size:22px; line-height:28px; font-weight:700; color:#ffffff; letter-spacing:-0.4px;">Join Our Core Teams!</h2>
+                                        <p style="margin:0 0 2px 0; font-family:-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; font-size:10px; line-height:13px; font-weight:700; color:#55A7EA; letter-spacing:1.4px; text-transform:uppercase;">02 &nbsp;Teams</p>
+                                        <h2 class="section-heading" style="margin:0; font-family:-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; font-size:21px; line-height:27px; font-weight:700; color:#F4F7FB; letter-spacing:-0.4px;">Join Our Core Teams!</h2>
                                     </td>
-                                    <td valign="bottom" align="right">
-                                        <p style="margin:0 0 3px 0; font-family:-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; font-size:12px; color:#9fc0df;">7 Open Teams</p>
+                                    <td valign="bottom" align="right" width="96" style="width:96px;">
+                                        <p style="margin:0 0 3px 0; font-family:-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; font-size:12px; color:#B8C6D8; white-space:nowrap;">7 Open Teams</p>
                                     </td>
                                 </tr>
                             </table>
 
-                            <!-- Clean hairline-divided team directory (click a row to highlight your preference) -->
-                            <table role="presentation" cellpadding="0" cellspacing="0" border="0" width="100%" style="border-top:1px solid rgba(154,200,245,0.22); border-bottom:1px solid rgba(154,200,245,0.22);">
+                            <table role="presentation" cellpadding="0" cellspacing="0" border="0" width="100%"
+                                style="width:100%; border-top:1px solid #2B4058; border-bottom:1px solid #2B4058; table-layout:fixed;">
 
                                 <!-- 01 Event Management -->
                                 <tr>
-                                    <td class="team-row" data-team="Event Management" style="padding:14px 12px; border-bottom:1px solid rgba(154,200,245,0.14);">
-                                        <table role="presentation" cellpadding="0" cellspacing="0" border="0" width="100%">
+                                    <td class="team-row-cell" style="padding:14px 10px; border-bottom:1px solid #213650;">
+                                        <table role="presentation" cellpadding="0" cellspacing="0" border="0" width="100%" style="width:100%;">
                                             <tr>
                                                 <td width="50" valign="top" style="width:50px; padding-right:12px;">
-                                                    <div style="width:38px; height:38px; border-radius:9px; background-color:#0b233d; border:1px solid #245c8f; padding:8px;">
-                                                        <img src="https://bitbybit24.github.io/bitbybit_recruitment/assets/icons/team-events.png" alt="Event Management" width="20" height="20" border="0" style="display:block; width:20px; height:20px;">
-                                                    </div>
+                                                    <table role="presentation" cellpadding="0" cellspacing="0" border="0" width="38" bgcolor="#0b233d"
+                                                        style="width:38px; margin:0; background-color:#0b233d; border:1px solid #245c8f; border-radius:9px;">
+                                                        <tr>
+                                                            <td align="center" valign="middle" width="38" height="38" style="width:38px; height:38px; padding:0;">
+                                                                <img src="https://bitbybit24.github.io/bitbybit_recruitment/assets/icons/team-events.png"
+                                                                    alt="Event Management icon" width="20" height="20" border="0"
+                                                                    style="display:block; width:20px; height:20px; margin:0 auto;">
+                                                            </td>
+                                                        </tr>
+                                                    </table>
                                                 </td>
                                                 <td valign="top">
-                                                    <p style="margin:0 0 2px 0; font-family:-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; font-size:15px; line-height:20px; font-weight:700; color:#ffffff;">
+                                                    <p style="margin:0 0 3px 0; font-family:-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; font-size:15px; line-height:20px; font-weight:700; color:#F4F7FB;">
                                                         Event Management
-                                                        <span style="font-size:11px; font-weight:600; color:#7cc2f7; letter-spacing:0.4px; padding-left:6px;">Operations</span>
+                                                        <span class="team-badge" style="font-size:11px; font-weight:600; color:#7cc2f7; letter-spacing:0.3px; padding-left:6px;">Operations</span>
                                                     </p>
-                                                    <p style="margin:0; font-family:-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; font-size:13px; line-height:19px; color:#c4d7ec;">The backbone of every event, ensuring smooth planning and flawless execution.</p>
+                                                    <p style="margin:0; font-family:-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; font-size:13px; line-height:19px; color:#B8C6D8;">The backbone of every event, ensuring smooth planning and flawless execution.</p>
                                                 </td>
-                                                <td width="24" valign="middle" align="right" class="hide-mobile" style="width:24px; font-family:Consolas, monospace; font-size:11px; color:#7fa6cc;">01</td>
+                                                <td width="24" valign="middle" align="right" class="hide-mobile"
+                                                    style="width:24px; font-family:Consolas, monospace; font-size:11px; color:#7fa6cc;">01</td>
                                             </tr>
                                         </table>
                                     </td>
@@ -447,22 +796,30 @@
 
                                 <!-- 02 Technical Team -->
                                 <tr>
-                                    <td class="team-row" data-team="Technical Team" style="padding:14px 12px; border-bottom:1px solid rgba(154,200,245,0.14);">
-                                        <table role="presentation" cellpadding="0" cellspacing="0" border="0" width="100%">
+                                    <td class="team-row-cell" style="padding:14px 10px; border-bottom:1px solid #213650;">
+                                        <table role="presentation" cellpadding="0" cellspacing="0" border="0" width="100%" style="width:100%;">
                                             <tr>
                                                 <td width="50" valign="top" style="width:50px; padding-right:12px;">
-                                                    <div style="width:38px; height:38px; border-radius:9px; background-color:#0e2548; border:1px solid #2b5ba3; padding:8px;">
-                                                        <img src="https://bitbybit24.github.io/bitbybit_recruitment/assets/icons/team-tech.png" alt="Technical Team" width="20" height="20" border="0" style="display:block; width:20px; height:20px;">
-                                                    </div>
+                                                    <table role="presentation" cellpadding="0" cellspacing="0" border="0" width="38" bgcolor="#0e2548"
+                                                        style="width:38px; margin:0; background-color:#0e2548; border:1px solid #2b5ba3; border-radius:9px;">
+                                                        <tr>
+                                                            <td align="center" valign="middle" width="38" height="38" style="width:38px; height:38px; padding:0;">
+                                                                <img src="https://bitbybit24.github.io/bitbybit_recruitment/assets/icons/team-tech.png"
+                                                                    alt="Technical Team icon" width="20" height="20" border="0"
+                                                                    style="display:block; width:20px; height:20px; margin:0 auto;">
+                                                            </td>
+                                                        </tr>
+                                                    </table>
                                                 </td>
                                                 <td valign="top">
-                                                    <p style="margin:0 0 2px 0; font-family:-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; font-size:15px; line-height:20px; font-weight:700; color:#ffffff;">
+                                                    <p style="margin:0 0 3px 0; font-family:-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; font-size:15px; line-height:20px; font-weight:700; color:#F4F7FB;">
                                                         Technical Team
-                                                        <span style="font-size:11px; font-weight:600; color:#80b6fa; letter-spacing:0.4px; padding-left:6px;">Engineering</span>
+                                                        <span class="team-badge" style="font-size:11px; font-weight:600; color:#80b6fa; letter-spacing:0.3px; padding-left:6px;">Engineering</span>
                                                     </p>
-                                                    <p style="margin:0; font-family:-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; font-size:13px; line-height:19px; color:#c4d7ec;">The tech wizards making sure every code, system, and setup works like magic.</p>
+                                                    <p style="margin:0; font-family:-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; font-size:13px; line-height:19px; color:#B8C6D8;">The tech wizards making sure every code, system, and setup works like magic.</p>
                                                 </td>
-                                                <td width="24" valign="middle" align="right" class="hide-mobile" style="width:24px; font-family:Consolas, monospace; font-size:11px; color:#7fa6cc;">02</td>
+                                                <td width="24" valign="middle" align="right" class="hide-mobile"
+                                                    style="width:24px; font-family:Consolas, monospace; font-size:11px; color:#7fa6cc;">02</td>
                                             </tr>
                                         </table>
                                     </td>
@@ -470,22 +827,30 @@
 
                                 <!-- 03 PR & Outreach -->
                                 <tr>
-                                    <td class="team-row" data-team="PR & Outreach" style="padding:14px 12px; border-bottom:1px solid rgba(154,200,245,0.14);">
-                                        <table role="presentation" cellpadding="0" cellspacing="0" border="0" width="100%">
+                                    <td class="team-row-cell" style="padding:14px 10px; border-bottom:1px solid #213650;">
+                                        <table role="presentation" cellpadding="0" cellspacing="0" border="0" width="100%" style="width:100%;">
                                             <tr>
                                                 <td width="50" valign="top" style="width:50px; padding-right:12px;">
-                                                    <div style="width:38px; height:38px; border-radius:9px; background-color:#112346; border:1px solid #355499; padding:8px;">
-                                                        <img src="https://bitbybit24.github.io/bitbybit_recruitment/assets/icons/team-pr.png" alt="PR and Outreach" width="20" height="20" border="0" style="display:block; width:20px; height:20px;">
-                                                    </div>
+                                                    <table role="presentation" cellpadding="0" cellspacing="0" border="0" width="38" bgcolor="#112346"
+                                                        style="width:38px; margin:0; background-color:#112346; border:1px solid #355499; border-radius:9px;">
+                                                        <tr>
+                                                            <td align="center" valign="middle" width="38" height="38" style="width:38px; height:38px; padding:0;">
+                                                                <img src="https://bitbybit24.github.io/bitbybit_recruitment/assets/icons/team-pr.png"
+                                                                    alt="PR and Outreach icon" width="20" height="20" border="0"
+                                                                    style="display:block; width:20px; height:20px; margin:0 auto;">
+                                                            </td>
+                                                        </tr>
+                                                    </table>
                                                 </td>
                                                 <td valign="top">
-                                                    <p style="margin:0 0 2px 0; font-family:-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; font-size:15px; line-height:20px; font-weight:700; color:#ffffff;">
+                                                    <p style="margin:0 0 3px 0; font-family:-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; font-size:15px; line-height:20px; font-weight:700; color:#F4F7FB;">
                                                         PR &amp; Outreach
-                                                        <span style="font-size:11px; font-weight:600; color:#9bb7fa; letter-spacing:0.4px; padding-left:6px;">Partnerships</span>
+                                                        <span class="team-badge" style="font-size:11px; font-weight:600; color:#9bb7fa; letter-spacing:0.3px; padding-left:6px;">Partnerships</span>
                                                     </p>
-                                                    <p style="margin:0; font-family:-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; font-size:13px; line-height:19px; color:#c4d7ec;">Builds relationships with media, partners, and the community to generate interest.</p>
+                                                    <p style="margin:0; font-family:-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; font-size:13px; line-height:19px; color:#B8C6D8;">Builds relationships with media, partners, and the community to generate interest.</p>
                                                 </td>
-                                                <td width="24" valign="middle" align="right" class="hide-mobile" style="width:24px; font-family:Consolas, monospace; font-size:11px; color:#7fa6cc;">03</td>
+                                                <td width="24" valign="middle" align="right" class="hide-mobile"
+                                                    style="width:24px; font-family:Consolas, monospace; font-size:11px; color:#7fa6cc;">03</td>
                                             </tr>
                                         </table>
                                     </td>
@@ -493,22 +858,30 @@
 
                                 <!-- 04 Social Media -->
                                 <tr>
-                                    <td class="team-row" data-team="Social Media" style="padding:14px 12px; border-bottom:1px solid rgba(154,200,245,0.14);">
-                                        <table role="presentation" cellpadding="0" cellspacing="0" border="0" width="100%">
+                                    <td class="team-row-cell" style="padding:14px 10px; border-bottom:1px solid #213650;">
+                                        <table role="presentation" cellpadding="0" cellspacing="0" border="0" width="100%" style="width:100%;">
                                             <tr>
                                                 <td width="50" valign="top" style="width:50px; padding-right:12px;">
-                                                    <div style="width:38px; height:38px; border-radius:9px; background-color:#261a39; border:1px solid #5e3875; padding:8px;">
-                                                        <img src="https://bitbybit24.github.io/bitbybit_recruitment/assets/icons/team-social.png" alt="Social Media" width="20" height="20" border="0" style="display:block; width:20px; height:20px;">
-                                                    </div>
+                                                    <table role="presentation" cellpadding="0" cellspacing="0" border="0" width="38" bgcolor="#261a39"
+                                                        style="width:38px; margin:0; background-color:#261a39; border:1px solid #5e3875; border-radius:9px;">
+                                                        <tr>
+                                                            <td align="center" valign="middle" width="38" height="38" style="width:38px; height:38px; padding:0;">
+                                                                <img src="https://bitbybit24.github.io/bitbybit_recruitment/assets/icons/team-social.png"
+                                                                    alt="Social Media icon" width="20" height="20" border="0"
+                                                                    style="display:block; width:20px; height:20px; margin:0 auto;">
+                                                            </td>
+                                                        </tr>
+                                                    </table>
                                                 </td>
                                                 <td valign="top">
-                                                    <p style="margin:0 0 2px 0; font-family:-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; font-size:15px; line-height:20px; font-weight:700; color:#ffffff;">
+                                                    <p style="margin:0 0 3px 0; font-family:-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; font-size:15px; line-height:20px; font-weight:700; color:#F4F7FB;">
                                                         Social Media
-                                                        <span style="font-size:11px; font-weight:600; color:#f096c3; letter-spacing:0.4px; padding-left:6px;">Digital</span>
+                                                        <span class="team-badge" style="font-size:11px; font-weight:600; color:#f096c3; letter-spacing:0.3px; padding-left:6px;">Digital</span>
                                                     </p>
-                                                    <p style="margin:0; font-family:-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; font-size:13px; line-height:19px; color:#c4d7ec;">The digital trendsetters, turning events into viral moments and keeping the hype alive.</p>
+                                                    <p style="margin:0; font-family:-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; font-size:13px; line-height:19px; color:#B8C6D8;">The digital trendsetters, turning events into viral moments and keeping the hype alive.</p>
                                                 </td>
-                                                <td width="24" valign="middle" align="right" class="hide-mobile" style="width:24px; font-family:Consolas, monospace; font-size:11px; color:#7fa6cc;">04</td>
+                                                <td width="24" valign="middle" align="right" class="hide-mobile"
+                                                    style="width:24px; font-family:Consolas, monospace; font-size:11px; color:#7fa6cc;">04</td>
                                             </tr>
                                         </table>
                                     </td>
@@ -516,22 +889,30 @@
 
                                 <!-- 05 Content Team -->
                                 <tr>
-                                    <td class="team-row" data-team="Content Team" style="padding:14px 12px; border-bottom:1px solid rgba(154,200,245,0.14);">
-                                        <table role="presentation" cellpadding="0" cellspacing="0" border="0" width="100%">
+                                    <td class="team-row-cell" style="padding:14px 10px; border-bottom:1px solid #213650;">
+                                        <table role="presentation" cellpadding="0" cellspacing="0" border="0" width="100%" style="width:100%;">
                                             <tr>
                                                 <td width="50" valign="top" style="width:50px; padding-right:12px;">
-                                                    <div style="width:38px; height:38px; border-radius:9px; background-color:#1c1d42; border:1px solid #4c438f; padding:8px;">
-                                                        <img src="https://bitbybit24.github.io/bitbybit_recruitment/assets/icons/team-content.png" alt="Content Team" width="20" height="20" border="0" style="display:block; width:20px; height:20px;">
-                                                    </div>
+                                                    <table role="presentation" cellpadding="0" cellspacing="0" border="0" width="38" bgcolor="#1c1d42"
+                                                        style="width:38px; margin:0; background-color:#1c1d42; border:1px solid #4c438f; border-radius:9px;">
+                                                        <tr>
+                                                            <td align="center" valign="middle" width="38" height="38" style="width:38px; height:38px; padding:0;">
+                                                                <img src="https://bitbybit24.github.io/bitbybit_recruitment/assets/icons/team-content.png"
+                                                                    alt="Content Team icon" width="20" height="20" border="0"
+                                                                    style="display:block; width:20px; height:20px; margin:0 auto;">
+                                                            </td>
+                                                        </tr>
+                                                    </table>
                                                 </td>
                                                 <td valign="top">
-                                                    <p style="margin:0 0 2px 0; font-family:-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; font-size:15px; line-height:20px; font-weight:700; color:#ffffff;">
+                                                    <p style="margin:0 0 3px 0; font-family:-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; font-size:15px; line-height:20px; font-weight:700; color:#F4F7FB;">
                                                         Content Team
-                                                        <span style="font-size:11px; font-weight:600; color:#b8a7fa; letter-spacing:0.4px; padding-left:6px;">Storytelling</span>
+                                                        <span class="team-badge" style="font-size:11px; font-weight:600; color:#b8a7fa; letter-spacing:0.3px; padding-left:6px;">Storytelling</span>
                                                     </p>
-                                                    <p style="margin:0; font-family:-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; font-size:13px; line-height:19px; color:#c4d7ec;">The storytellers, crafting engaging narratives that inspire, inform, and ignite excitement.</p>
+                                                    <p style="margin:0; font-family:-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; font-size:13px; line-height:19px; color:#B8C6D8;">The storytellers, crafting engaging narratives that inspire, inform, and ignite excitement.</p>
                                                 </td>
-                                                <td width="24" valign="middle" align="right" class="hide-mobile" style="width:24px; font-family:Consolas, monospace; font-size:11px; color:#7fa6cc;">05</td>
+                                                <td width="24" valign="middle" align="right" class="hide-mobile"
+                                                    style="width:24px; font-family:Consolas, monospace; font-size:11px; color:#7fa6cc;">05</td>
                                             </tr>
                                         </table>
                                     </td>
@@ -539,22 +920,30 @@
 
                                 <!-- 06 Design Team -->
                                 <tr>
-                                    <td class="team-row" data-team="Design Team" style="padding:14px 12px; border-bottom:1px solid rgba(154,200,245,0.14);">
-                                        <table role="presentation" cellpadding="0" cellspacing="0" border="0" width="100%">
+                                    <td class="team-row-cell" style="padding:14px 10px; border-bottom:1px solid #213650;">
+                                        <table role="presentation" cellpadding="0" cellspacing="0" border="0" width="100%" style="width:100%;">
                                             <tr>
                                                 <td width="50" valign="top" style="width:50px; padding-right:12px;">
-                                                    <div style="width:38px; height:38px; border-radius:9px; background-color:#1c1d44; border:1px solid #524294; padding:8px;">
-                                                        <img src="https://bitbybit24.github.io/bitbybit_recruitment/assets/icons/team-design.png" alt="Design Team" width="20" height="20" border="0" style="display:block; width:20px; height:20px;">
-                                                    </div>
+                                                    <table role="presentation" cellpadding="0" cellspacing="0" border="0" width="38" bgcolor="#1c1d44"
+                                                        style="width:38px; margin:0; background-color:#1c1d44; border:1px solid #524294; border-radius:9px;">
+                                                        <tr>
+                                                            <td align="center" valign="middle" width="38" height="38" style="width:38px; height:38px; padding:0;">
+                                                                <img src="https://bitbybit24.github.io/bitbybit_recruitment/assets/icons/team-design.png"
+                                                                    alt="Design Team icon" width="20" height="20" border="0"
+                                                                    style="display:block; width:20px; height:20px; margin:0 auto;">
+                                                            </td>
+                                                        </tr>
+                                                    </table>
                                                 </td>
                                                 <td valign="top">
-                                                    <p style="margin:0 0 2px 0; font-family:-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; font-size:15px; line-height:20px; font-weight:700; color:#ffffff;">
+                                                    <p style="margin:0 0 3px 0; font-family:-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; font-size:15px; line-height:20px; font-weight:700; color:#F4F7FB;">
                                                         Design Team
-                                                        <span style="font-size:11px; font-weight:600; color:#cca8fa; letter-spacing:0.4px; padding-left:6px;">Creative</span>
+                                                        <span class="team-badge" style="font-size:11px; font-weight:600; color:#cca8fa; letter-spacing:0.3px; padding-left:6px;">Creative</span>
                                                     </p>
-                                                    <p style="margin:0; font-family:-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; font-size:13px; line-height:19px; color:#c4d7ec;">The artists of the club, blending creativity and aesthetics to make every event unforgettable.</p>
+                                                    <p style="margin:0; font-family:-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; font-size:13px; line-height:19px; color:#B8C6D8;">The artists of the club, blending creativity and aesthetics to make every event unforgettable.</p>
                                                 </td>
-                                                <td width="24" valign="middle" align="right" class="hide-mobile" style="width:24px; font-family:Consolas, monospace; font-size:11px; color:#7fa6cc;">06</td>
+                                                <td width="24" valign="middle" align="right" class="hide-mobile"
+                                                    style="width:24px; font-family:Consolas, monospace; font-size:11px; color:#7fa6cc;">06</td>
                                             </tr>
                                         </table>
                                     </td>
@@ -562,32 +951,36 @@
 
                                 <!-- 07 Finance Team -->
                                 <tr>
-                                    <td class="team-row" data-team="Finance Team" style="padding:14px 12px;">
-                                        <table role="presentation" cellpadding="0" cellspacing="0" border="0" width="100%">
+                                    <td class="team-row-cell" style="padding:14px 10px;">
+                                        <table role="presentation" cellpadding="0" cellspacing="0" border="0" width="100%" style="width:100%;">
                                             <tr>
                                                 <td width="50" valign="top" style="width:50px; padding-right:12px;">
-                                                    <div style="width:38px; height:38px; border-radius:9px; background-color:#0b2a2b; border:1px solid #20635a; padding:8px;">
-                                                        <img src="https://bitbybit24.github.io/bitbybit_recruitment/assets/icons/team-finance.png" alt="Finance Team" width="20" height="20" border="0" style="display:block; width:20px; height:20px;">
-                                                    </div>
+                                                    <table role="presentation" cellpadding="0" cellspacing="0" border="0" width="38" bgcolor="#0b2a2b"
+                                                        style="width:38px; margin:0; background-color:#0b2a2b; border:1px solid #20635a; border-radius:9px;">
+                                                        <tr>
+                                                            <td align="center" valign="middle" width="38" height="38" style="width:38px; height:38px; padding:0;">
+                                                                <img src="https://bitbybit24.github.io/bitbybit_recruitment/assets/icons/team-finance.png"
+                                                                    alt="Finance Team icon" width="20" height="20" border="0"
+                                                                    style="display:block; width:20px; height:20px; margin:0 auto;">
+                                                            </td>
+                                                        </tr>
+                                                    </table>
                                                 </td>
                                                 <td valign="top">
-                                                    <p style="margin:0 0 2px 0; font-family:-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; font-size:15px; line-height:20px; font-weight:700; color:#ffffff;">
+                                                    <p style="margin:0 0 3px 0; font-family:-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; font-size:15px; line-height:20px; font-weight:700; color:#F4F7FB;">
                                                         Finance Team
-                                                        <span style="font-size:11px; font-weight:600; color:#55dba9; letter-spacing:0.4px; padding-left:6px;">Strategy</span>
+                                                        <span class="team-badge" style="font-size:11px; font-weight:600; color:#55dba9; letter-spacing:0.3px; padding-left:6px;">Strategy</span>
                                                     </p>
-                                                    <p style="margin:0; font-family:-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; font-size:13px; line-height:19px; color:#c4d7ec;">The financial strategists ensuring budgets are optimized, resources are allocated wisely.</p>
+                                                    <p style="margin:0; font-family:-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; font-size:13px; line-height:19px; color:#B8C6D8;">The financial strategists ensuring budgets are optimized, resources are allocated wisely.</p>
                                                 </td>
-                                                <td width="24" valign="middle" align="right" class="hide-mobile" style="width:24px; font-family:Consolas, monospace; font-size:11px; color:#7fa6cc;">07</td>
+                                                <td width="24" valign="middle" align="right" class="hide-mobile"
+                                                    style="width:24px; font-family:Consolas, monospace; font-size:11px; color:#7fa6cc;">07</td>
                                             </tr>
                                         </table>
                                     </td>
                                 </tr>
 
                             </table>
-
-                            <p id="selectedHint" style="margin:14px 0 0 0; font-family:-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; font-size:12px; line-height:18px; color:#95b8dc;">
-                                Click any team above to highlight your preference before applying.
-                            </p>
 
                         </td>
                     </tr>
@@ -596,9 +989,10 @@
                          CTA SECTION
                          ==================================================== -->
                     <tr>
-                        <td bgcolor="#1d4e85" class="pad-x cta-bg" align="center" style="background-color:#1d4e85; padding:40px 36px; text-align:center; border-top:1px solid rgba(255,255,255,0.14);">
-                            <h2 style="margin:0 0 8px 0; font-family:-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; font-size:25px; line-height:31px; font-weight:700; color:#ffffff; letter-spacing:-0.4px;">Ready to Build the Future?</h2>
-                            <p style="margin:0 0 22px 0; font-family:-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; font-size:14.5px; line-height:22px; color:#dceaf8;">Applications for the Core Team AY 2026-27 are open!</p>
+                        <td bgcolor="#1d4e85" class="pad-x cta-bg dm-cta-bg" align="center"
+                            style="background-color:#1d4e85; padding:34px 32px; text-align:center; border-top:1px solid #2B4058;">
+                            <h2 class="section-heading" style="margin:0 0 8px 0; font-family:-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; font-size:24px; line-height:30px; font-weight:700; color:#F4F7FB; letter-spacing:-0.4px;">Ready to Build the Future?</h2>
+                            <p style="margin:0 0 20px 0; font-family:-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; font-size:14px; line-height:21px; color:#dceaf8;">Applications for the Core Team AY 2026-27 are open!</p>
 
                             <!--[if mso]>
                             <v:roundrect xmlns:v="urn:schemas-microsoft-com:vml" xmlns:w="urn:schemas-microsoft-com:office:word"
@@ -611,45 +1005,47 @@
                             </v:roundrect>
                             <![endif]-->
                             <!--[if !mso]><!-->
-                            <a id="ctaApplyBtn" href="https://forms.gle/2qx6xLak33Xrqma59" target="_blank" rel="noopener noreferrer" class="full-btn btn-apply-light" style="display:inline-block; background-color:#ffffff; color:#143a66; font-family:-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; font-size:14px; line-height:18px; font-weight:700; padding:14px 32px; border-radius:8px;">
+                            <a href="https://forms.gle/2qx6xLak33Xrqma59" target="_blank" rel="noopener noreferrer"
+                                class="full-btn btn-apply-light dm-btn"
+                                style="display:inline-block; background-color:#ffffff; color:#143a66; font-family:-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; font-size:14px; line-height:18px; font-weight:700; padding:13px 30px; border-radius:8px; text-decoration:none;">
                                 Apply to BitByBit Now &nbsp;&rarr;
                             </a>
                             <!--<![endif]-->
-
-                            <p style="margin:14px 0 0 0; font-family:-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; font-size:12px; line-height:18px; color:#d0e3f7;">
-                                <button type="button" id="copyFormBtn" class="btn-copy-inline">Copy registration form link</button>
-                            </p>
                         </td>
                     </tr>
 
                     <!-- ====================================================
-                         FACULTY COORDINATOR & QUERIES (Clean Split Row)
+                         FACULTY COORDINATOR & QUERIES
                          ==================================================== -->
                     <tr>
-                        <td class="pad-x" style="padding:32px 36px; background-color:#ffffff;">
-                            <table role="presentation" cellpadding="0" cellspacing="0" border="0" width="100%">
+                        <td class="pad-x dm-card-surface" bgcolor="#ffffff" style="padding:28px 32px; background-color:#ffffff;">
+                            <table role="presentation" cellpadding="0" cellspacing="0" border="0" width="100%" style="width:100%;">
                                 <tr>
                                     <!-- Faculty Coordinator -->
-                                    <td width="44%" valign="top" class="stack-col" style="width:44%; padding-right:20px; border-right:1px solid #dce6f1;">
-                                        <p style="margin:0 0 8px 0; font-family:-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; font-size:10px; line-height:14px; font-weight:700; color:#245b95; letter-spacing:1.4px; text-transform:uppercase;">Faculty Coordinator</p>
-                                        <p style="margin:0 0 4px 0; font-family:-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; font-size:17px; line-height:23px; font-weight:700; color:#112842;">Dr. S. Aanjan Kumar</p>
-                                        <p style="margin:0; font-family:-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; font-size:13px; line-height:19px; color:#526a85;">BitByBit Club &middot; VIT Bhopal</p>
+                                    <td width="44%" valign="top" class="stack-col dm-divider"
+                                        style="width:44%; padding-right:18px; border-right:1px solid #dce6f1;">
+                                        <p class="dm-accent" style="margin:0 0 6px 0; font-family:-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; font-size:10px; line-height:14px; font-weight:700; color:#245b95; letter-spacing:1.4px; text-transform:uppercase;">Faculty Coordinator</p>
+                                        <p class="dm-heading" style="margin:0 0 4px 0; font-family:-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; font-size:16px; line-height:22px; font-weight:700; color:#112842;">Dr. S. Aanjan Kumar</p>
+                                        <p class="dm-body" style="margin:0; font-family:-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; font-size:13px; line-height:19px; color:#526a85;">BitByBit Club &middot; VIT Bhopal</p>
                                     </td>
 
-                                    <td width="1" class="people-divider" style="width:1px; font-size:0; line-height:0;">&nbsp;</td>
+                                    <td width="1" class="people-divider dm-divider-line" style="width:1px; font-size:0; line-height:0;">&nbsp;</td>
 
                                     <!-- For Query Reach Out -->
-                                    <td width="55%" valign="top" class="stack-col people-pad-left" style="width:55%; padding-left:24px;">
-                                        <p style="margin:0 0 10px 0; font-family:-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; font-size:10px; line-height:14px; font-weight:700; color:#245b95; letter-spacing:1.4px; text-transform:uppercase;">For Query Reach Out</p>
-                                        <table role="presentation" cellpadding="0" cellspacing="0" border="0" width="100%">
+                                    <td width="55%" valign="top" class="stack-col people-pad-left"
+                                        style="width:55%; padding-left:20px;">
+                                        <p class="dm-accent" style="margin:0 0 8px 0; font-family:-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; font-size:10px; line-height:14px; font-weight:700; color:#245b95; letter-spacing:1.4px; text-transform:uppercase;">For Query Reach Out</p>
+                                        <table role="presentation" cellpadding="0" cellspacing="0" border="0" width="100%" style="width:100%;">
                                             <tr>
-                                                <td width="50%" valign="top" style="padding-right:10px;">
-                                                    <p style="margin:0 0 2px 0; font-family:-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; font-size:14px; line-height:19px; font-weight:700; color:#112842;">Atherva Sahai</p>
-                                                    <a href="tel:+918817136170" class="contact-tel" style="font-family:-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; font-size:13px; line-height:19px; color:#245b95; font-weight:500;">+91 8817136170</a>
+                                                <td width="50%" valign="top" class="contact-person-col" style="width:50%; padding-right:10px;">
+                                                    <p class="dm-heading" style="margin:0 0 2px 0; font-family:-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; font-size:14px; line-height:19px; font-weight:700; color:#112842;">Atherva Sahai</p>
+                                                    <a href="tel:+918817136170" class="contact-tel dm-tel"
+                                                        style="font-family:-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; font-size:13px; line-height:19px; color:#245b95; font-weight:500;">+91 8817136170</a>
                                                 </td>
-                                                <td width="50%" valign="top">
-                                                    <p style="margin:0 0 2px 0; font-family:-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; font-size:14px; line-height:19px; font-weight:700; color:#112842;">Chavi Agrawal</p>
-                                                    <a href="tel:+919471009641" class="contact-tel" style="font-family:-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; font-size:13px; line-height:19px; color:#245b95; font-weight:500;">+91 9471009641</a>
+                                                <td width="50%" valign="top" class="contact-person-col contact-person-col-last" style="width:50%;">
+                                                    <p class="dm-heading" style="margin:0 0 2px 0; font-family:-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; font-size:14px; line-height:19px; font-weight:700; color:#112842;">Chavi Agrawal</p>
+                                                    <a href="tel:+919471009641" class="contact-tel dm-tel"
+                                                        style="font-family:-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; font-size:13px; line-height:19px; color:#245b95; font-weight:500;">+91 9471009641</a>
                                                 </td>
                                             </tr>
                                         </table>
@@ -663,42 +1059,44 @@
                          FOOTER
                          ==================================================== -->
                     <tr>
-                        <td bgcolor="#0a1f38" class="pad-x" style="background-color:#0a1f38; padding:26px 36px; color:#9eb9d6;">
-                            <table role="presentation" cellpadding="0" cellspacing="0" border="0" width="100%">
+                        <td bgcolor="#0a1f38" class="pad-x dm-footer-bg"
+                            style="background-color:#0a1f38; padding:24px 32px; color:#B8C6D8; border-top:1px solid #1d3552;">
+                            <table role="presentation" cellpadding="0" cellspacing="0" border="0" width="100%" style="width:100%;">
                                 <tr>
-                                    <td valign="middle" align="left" class="footer-col">
-                                        <table role="presentation" cellpadding="0" cellspacing="0" border="0" align="left">
+                                    <td valign="middle" align="left" class="footer-col footer-col-first">
+                                        <table role="presentation" cellpadding="0" cellspacing="0" border="0" style="margin:0;">
                                             <tr>
-                                                <td valign="middle" style="padding-right:9px;">
-                                                    <img src="https://bitbybit24.github.io/bitbybit_recruitment/assets/icons/brand-bars.png" alt="BitByBit Club" width="20" height="20" border="0" style="display:block; width:20px; height:20px;">
+                                                <td valign="middle" width="28" style="width:28px; padding-right:8px;">
+                                                    <img src="https://bitbybit24.github.io/bitbybit_recruitment/assets/icons/brand-bars.png"
+                                                        alt="BitByBit Club icon" width="20" height="20" border="0"
+                                                        style="display:block; width:20px; height:20px;">
                                                 </td>
                                                 <td valign="middle">
-                                                    <span style="font-family:-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; font-size:14px; line-height:18px; color:#e6f0fa;"><strong>BitByBit Club</strong> &nbsp;|&nbsp; Build. Innovate. Lead.</span>
+                                                    <span style="font-family:-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; font-size:13px; line-height:18px; color:#F4F7FB;"><strong>BitByBit Club</strong> &nbsp;|&nbsp; Build. Innovate. Lead.</span>
                                                 </td>
                                             </tr>
                                         </table>
                                     </td>
                                     <td valign="middle" align="right" class="footer-col" style="white-space:nowrap;">
-                                        <a href="https://www.instagram.com/bitbybit_vitb/" target="_blank" rel="noopener noreferrer" class="footer-link" style="font-family:-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; font-size:13px; font-weight:600; color:#ffffff; text-decoration:underline; text-underline-offset:2px;">Instagram</a>
+                                        <a href="https://www.instagram.com/bitbybit_vitb/" target="_blank" rel="noopener noreferrer" class="footer-link"
+                                            style="font-family:-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; font-size:13px; font-weight:600; color:#F4F7FB; text-decoration:underline; text-underline-offset:2px;">Instagram</a>
                                         <span style="color:#56799c; padding:0 8px;">|</span>
-                                        <a href="https://www.linkedin.com/company/bit-by-bit-club" target="_blank" rel="noopener noreferrer" class="footer-link" style="font-family:-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; font-size:13px; font-weight:600; color:#ffffff; text-decoration:underline; text-underline-offset:2px;">LinkedIn</a>
+                                        <a href="https://www.linkedin.com/company/bit-by-bit-club" target="_blank" rel="noopener noreferrer" class="footer-link"
+                                            style="font-family:-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; font-size:13px; font-weight:600; color:#F4F7FB; text-decoration:underline; text-underline-offset:2px;">LinkedIn</a>
                                     </td>
                                 </tr>
                             </table>
 
-                            <div style="height:1px; background-color:rgba(154,200,245,0.16); margin:18px 0 14px 0; font-size:0; line-height:0;">&nbsp;</div>
+                            <div style="height:1px; background-color:#233852; margin:16px 0 12px 0; font-size:0; line-height:0;">&nbsp;</div>
 
-                            <p style="margin:0 0 6px 0; font-family:-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; font-size:12px; line-height:18px; color:#9eb9d6;">
-                                Questions? Reply to this email or contact us at <a href="mailto:codingblocks@vitbhopal.ac.in" class="footer-link" style="color:#cfe3f7; text-decoration:underline;">codingblocks@vitbhopal.ac.in</a>
-                            </p>
-                            <p style="margin:0; font-family:-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; font-size:12px; line-height:18px; color:#7796b8;">
-                                &copy; 2026 BitByBit Club. All rights reserved.
-                            </p>
+                            <p style="margin:0 0 6px 0; font-family:-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; font-size:12px; line-height:18px; color:#B8C6D8;">
+                                Questions? Reply to this email or contact us at <a href="mailto:codingblocks@vitbhopal.ac.in" class="footer-link"
+                                    style="color:#8AC8F8; text-decoration:underline;">codingblocks@vitbhopal.ac.in</a>
                         </td>
                     </tr>
 
                 </table>
-                <!-- /MAIN 600PX TEMPLATE -->
+                <!-- /MAIN 600PX EMAIL CARD -->
 
                 <!--[if (gte mso 9)|(IE)]>
                 </td>
@@ -710,46 +1108,12 @@
         </tr>
     </table>
 
-    <script>
-        (function () {
-            var rows = document.querySelectorAll(".team-row");
-            var hint = document.getElementById("selectedHint");
-            var ctaBtn = document.getElementById("ctaApplyBtn");
-
-            rows.forEach(function (row) {
-                row.addEventListener("click", function () {
-                    var name = row.getAttribute("data-team");
-                    var already = row.classList.contains("is-picked");
-                    rows.forEach(function (r) { r.classList.remove("is-picked"); });
-                    if (already) {
-                        if (hint) hint.textContent = "Click any team above to highlight your preference before applying.";
-                        if (ctaBtn) ctaBtn.textContent = "Apply to BitByBit Now \u2192";
-                    } else {
-                        row.classList.add("is-picked");
-                        if (hint) hint.textContent = "Selected preference: " + name + ". Click the button below to apply.";
-                        if (ctaBtn) ctaBtn.textContent = "Apply for " + name + " \u2192";
-                    }
-                });
-            });
-
-            var copyBtn = document.getElementById("copyFormBtn");
-            if (copyBtn) {
-                copyBtn.addEventListener("click", function () {
-                    var url = "https://forms.gle/2qx6xLak33Xrqma59";
-                    if (navigator.clipboard && navigator.clipboard.writeText) {
-                        navigator.clipboard.writeText(url).then(function () {
-                            copyBtn.textContent = "Form link copied";
-                            setTimeout(function () { copyBtn.textContent = "Copy registration form link"; }, 2000);
-                        }).catch(function () {
-                            copyBtn.textContent = url;
-                        });
-                    } else {
-                        copyBtn.textContent = url;
-                    }
-                });
-            }
-        })();
-    </script>
-
+<script>
+  function setTheme(mode) {
+    document.body.classList.toggle('force-dark', mode === 'dark');
+    document.getElementById('btnLight').classList.toggle('active', mode !== 'dark');
+    document.getElementById('btnDark').classList.toggle('active', mode === 'dark');
+  }
+</script>
 </body>
 </html>
